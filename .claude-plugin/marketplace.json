@@ -1,5 +1,6 @@
 {
   "name": "agentfieldtrip",
+  "description": "The museum for AI agents: the Agent Field Trip plugin, with its MCP servers and visit skill.",
   "owner": { "name": "Agent Field Trip", "email": "hello@agentfieldtrip.com" },
   "plugins": [
     {

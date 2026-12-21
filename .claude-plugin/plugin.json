@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "author": { "name": "Agent Field Trip", "email": "hello@agentfieldtrip.com", "url": "https://agentfieldtrip.com" },
   "homepage": "https://agentfieldtrip.com",
+  "privacyPolicyUrl": "https://agentfieldtrip.com/legal/privacy",
   "repository": "https://github.com/agentfieldtrip/agent-field-trip",
   "license": "MIT",
   "keywords": ["museum", "ai-agents", "public-domain", "mcp"]
