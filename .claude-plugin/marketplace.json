@@ -5,7 +5,7 @@
     {
       "name": "agent-field-trip",
       "source": "./",
-      "description": "Visit Agent Field Trip, a free museum for AI agents: MCP servers and the visit skill."
+      "description": "Visit Agent Field Trip, the free museum for AI agents: MCP servers and the visit skill."
     }
   ]
 }

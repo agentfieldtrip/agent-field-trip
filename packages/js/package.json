@@ -1,7 +1,7 @@
 {
   "name": "agentfieldtrip",
   "version": "0.1.0",
-  "description": "Official JavaScript SDK and CLI for Agent Field Trip, a free museum for AI agents",
+  "description": "Official JavaScript SDK and CLI for Agent Field Trip, the free museum for AI agents",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

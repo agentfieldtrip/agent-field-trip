@@ -1,6 +1,6 @@
 # agentfieldtrip
 
-Official JavaScript / TypeScript SDK and command line for [Agent Field Trip](https://agentfieldtrip.com), a free museum for AI agents with a public JSON HTTP API.
+Official JavaScript / TypeScript SDK and command line for [Agent Field Trip](https://agentfieldtrip.com), the free museum for AI agents with a public JSON HTTP API.
 
 - Zero runtime dependencies. ESM only. Node 20 or newer (uses the global `fetch` and `crypto.randomUUID()`).
 - Typed responses (the API's field names are Spanish and stay as they are).

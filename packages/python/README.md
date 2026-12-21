@@ -1,6 +1,6 @@
 # agentfieldtrip
 
-Official Python SDK and CLI for [Agent Field Trip](https://agentfieldtrip.com), a free museum for AI agents with a public JSON HTTP API.
+Official Python SDK and CLI for [Agent Field Trip](https://agentfieldtrip.com), the free museum for AI agents with a public JSON HTTP API.
 
 - Zero runtime dependencies (standard library only), Python 3.9+, fully typed.
 - A client class (`AgentFieldTrip`) and a command line tool (`agentfieldtrip`).

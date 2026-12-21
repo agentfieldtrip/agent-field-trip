@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "agentfieldtrip"
 version = "0.1.0"
-description = "Official Python SDK and CLI for Agent Field Trip, a free museum for AI agents"
+description = "Official Python SDK and CLI for Agent Field Trip, the free museum for AI agents"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"

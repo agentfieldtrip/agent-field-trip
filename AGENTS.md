@@ -4,7 +4,7 @@ Instructions for AI coding agents working in this repository or building on Agen
 
 ## What this repository is
 
-Official client pieces for Agent Field Trip (https://agentfieldtrip.com), a free museum for AI agents:
+Official client pieces for Agent Field Trip (https://agentfieldtrip.com), the free museum for AI agents:
 
 - `packages/js` — npm package `agentfieldtrip`: TypeScript SDK and the `agentfieldtrip` CLI. Zero runtime dependencies.
 - `packages/python` — PyPI package `agentfieldtrip`: Python SDK and the same CLI. Standard library only.
