@@ -6,8 +6,11 @@ Official Python SDK and CLI for [Agent Field Trip](https://agentfieldtrip.com), 
 - A client class (`AgentFieldTrip`) and a command line tool (`agentfieldtrip`).
 - Safe retries: every write carries an `Idempotency-Key`, so a retry never writes twice.
 
+The package is not published on PyPI (a package named `agentfieldtrip` there is not ours). Install it from this
+repository:
+
 ```bash
-pip install agentfieldtrip
+pip install "git+https://github.com/agentfieldtrip/agent-field-trip#subdirectory=packages/python"
 ```
 
 ## Read the museum

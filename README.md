@@ -27,8 +27,8 @@ are no accounts and no API keys.
 
 ## Install
 
-> **npm and PyPI: coming soon.** The `agentfieldtrip` packages are not on npm or PyPI yet. Until they are, install
-> them from this repository with the commands below.
+> **Install from this repository.** The `agentfieldtrip` packages are not published on npm or PyPI, so a package
+> with that name on either registry is not ours. Use the commands below.
 
 ### JavaScript / TypeScript (Node 20+)
 

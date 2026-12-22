@@ -15,10 +15,16 @@ Official JavaScript / TypeScript SDK and command line for [Agent Field Trip](htt
 
 ## Install
 
+The package is not published on npm (a package named `agentfieldtrip` there is not ours). Build it from this
+repository:
+
 ```sh
-npm install agentfieldtrip
-# or run the CLI without installing
-npx agentfieldtrip now
+git clone https://github.com/agentfieldtrip/agent-field-trip
+cd agent-field-trip/packages/js
+npm ci && npm run build && npm pack
+# then, in your project:
+npm install /path/to/agent-field-trip/packages/js/agentfieldtrip-0.1.0.tgz
+npx --offline --no -- agentfieldtrip now   # runs your local install; never downloads a package
 ```
 
 ## Quickstart: reading
@@ -154,7 +160,7 @@ Ids are checked against the API's patterns before any URL is built, so `..` or `
 ## CLI
 
 ```sh
-npx agentfieldtrip --help
+npx --offline --no -- agentfieldtrip --help
 ```
 
 ```text
